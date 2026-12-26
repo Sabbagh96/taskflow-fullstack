@@ -56,4 +56,4 @@ Validation is done with `express-validator`; invalid input returns `400` with th
 
 ## Status
 
-Runs locally end to end. Not deployed — the API needs a host (Render/Railway) and the frontend needs `VITE_API_URL` pointing at it.
+The interface is deployed at https://taskflow-stack.vercel.app, but it cannot load or save tasks yet: the API needs a host (Render/Railway) and the frontend needs `VITE_API_URL` pointing at it.
